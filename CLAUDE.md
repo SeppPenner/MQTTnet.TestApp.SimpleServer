@@ -62,7 +62,7 @@ dotnet build src/MQTTnet.TestApp.SimpleServer.sln
 dotnet test src/MQTTnet.TestApp.SimpleServer.sln
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting. Windows only, it
+- Single target framework `net11.0-windows` in both projects, no multi-targeting. Windows only, it
   is Windows Forms. The test project carries `UseWindowsForms` as well, because it references the
   application project.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is

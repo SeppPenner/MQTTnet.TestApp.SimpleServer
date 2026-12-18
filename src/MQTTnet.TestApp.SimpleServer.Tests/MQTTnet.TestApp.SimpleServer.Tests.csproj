@@ -4,7 +4,7 @@
         <OutputType>Library</OutputType>
         <!-- The tests reference the application project, which is Windows Forms, so they carry the same
              target framework and the same Windows Forms switch. -->
-        <TargetFramework>net10.0-windows</TargetFramework>
+        <TargetFramework>net11.0-windows</TargetFramework>
         <UseWindowsForms>true</UseWindowsForms>
         <LangVersion>latest</LangVersion>
         <Nullable>enable</Nullable>
